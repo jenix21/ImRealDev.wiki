@@ -107,6 +107,6 @@
 * 단축키 지정 (Code – Preference – Keyboard Shortcuts)
 ```
 [
-    { "key": "shift+cmd+r", "command": "workbench.action.tasks.runTask" }
+    { "key": "ctrl+shift+r", "command": "workbench.action.tasks.runTask" }
 ]
 ```
