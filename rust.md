@@ -22,6 +22,7 @@
     "rust.checkWith": "build"
 }
 ```
+
 ### build & run
 * 커멘드 팔레트 실행(Ctrl + shift + p) > `Tasks : Configure Task Runner` 선택
 * `tasks.json` 파일이 열리고, 현재 프로젝트의 `.vscode` 디렉토리에 저장됨.
@@ -102,4 +103,10 @@
     ]
  
 }
+```
+* 단축키 지정 (Code – Preference – Keyboard Shortcuts)
+```
+[
+    { "key": "shift+cmd+r", "command": "workbench.action.tasks.runTask" }
+]
 ```
