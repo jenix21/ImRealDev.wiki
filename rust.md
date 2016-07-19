@@ -11,5 +11,14 @@
   * `settings.json` 파일 설정
     * `C:\Users\계정명\.vscode`
     ```
-
+{
+    "rust.racerPath": "C:\Users\계정명\.cargo\bin",
+    "rust.rustLangSrcPath": "C:\_devx\rust\src",
+    "rust.rustfmtPath": "C:\Users\계정명\.cargo\bin",
+    "rust.cargoPath": "C:\_lang\rust\bin",
+    "rust.cargoHomePath": null,
+    "rust.formatOnSave": false,
+    "rust.checkOnSave": false,
+    "rust.checkWith": "build"
+}
 ```
