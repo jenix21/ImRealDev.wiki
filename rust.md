@@ -6,3 +6,5 @@
     * `cargo install racer`
   * rustfmt 설치
     * `cargo install rustfmt`
+  * racer, rustfmt 설치 경로를 PATH 에 추가
+    * `C:\Users\계정명\.cargo\bin`
