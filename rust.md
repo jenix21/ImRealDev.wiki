@@ -1,3 +1,4 @@
+## [Coding Style Guide](https://github.com/jenix21/rust_study/wiki/Coding-Style-Guide)
 ## visual studio code
 ### code completion
 * [RustyCode](https://github.com/saviorisdead/RustyCode) extension 설치
